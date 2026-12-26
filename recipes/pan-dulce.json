@@ -1,0 +1,194 @@
+{
+  "id": "pan-dulce",
+  "icon": "pan",
+  "title": "Pan Dulce",
+  "subtitle": "Receta de @majogm · con esponja y frutos secos · leudado largo en heladera",
+  "servings": "4 panes de 1/2 kg + 1 de 250 g",
+  "time": "Esponja 20 min + 3 h de leudado (o toda la noche en heladera) + 1 1/2 h en molde",
+  "oven": "180°C, unos 40 min (panes de 1/2 kg)",
+  "ingredients": [
+    {
+      "group": "Esponja"
+    },
+    {
+      "name": "Levadura fresca",
+      "amount": "50 g",
+      "id": "levadura"
+    },
+    {
+      "name": "Azúcar",
+      "amount": "20 g",
+      "id": "azucar-esponja"
+    },
+    {
+      "name": "Harina 0000",
+      "amount": "60 g",
+      "id": "harina-esponja"
+    },
+    {
+      "name": "Leche tibia",
+      "amount": "140 cc",
+      "id": "leche"
+    },
+    {
+      "group": "Masa"
+    },
+    {
+      "name": "Harina 0000",
+      "amount": "700 g",
+      "id": "harina-masa"
+    },
+    {
+      "name": "Azúcar rubia (o común)",
+      "amount": "150 g",
+      "id": "azucar-masa"
+    },
+    {
+      "name": "Sal",
+      "amount": "1 pizca",
+      "id": "sal"
+    },
+    {
+      "name": "Huevos",
+      "amount": "5 u.",
+      "id": "huevos"
+    },
+    {
+      "name": "Manteca pomada",
+      "amount": "200 g",
+      "id": "manteca"
+    },
+    {
+      "name": "Agua de azahar",
+      "amount": "10 cc",
+      "id": "azahar"
+    },
+    {
+      "name": "Esencia de vainilla",
+      "amount": "15 cc",
+      "id": "vainilla"
+    },
+    {
+      "name": "Extracto de malta (o miel)",
+      "amount": "15 g",
+      "id": "malta"
+    },
+    {
+      "name": "Esponja",
+      "amount": "toda",
+      "id": "esponja"
+    },
+    {
+      "group": "Frutos secos"
+    },
+    {
+      "name": "Avellanas",
+      "amount": "150 g",
+      "id": "avellanas"
+    },
+    {
+      "name": "Nueces pecan",
+      "amount": "150 g",
+      "id": "pecan"
+    },
+    {
+      "name": "Almendras",
+      "amount": "150 g",
+      "id": "almendras"
+    },
+    {
+      "name": "Castañas de cajú",
+      "amount": "150 g",
+      "id": "caju"
+    },
+    {
+      "group": "Terminación (una de las dos)"
+    },
+    {
+      "name": "Almíbar (2 partes de azúcar, 1 de agua)",
+      "amount": "c/n",
+      "id": "almibar"
+    },
+    {
+      "name": "Azúcar impalpable",
+      "amount": "c/n",
+      "id": "impalpable"
+    }
+  ],
+  "notes": "Si se usa miel en lugar de extracto de malta, bajar el azúcar rubia de 150 g a 120 g. Almíbar: el doble de azúcar que de agua, al fuego hasta que empiece a espesar, sin que se dore. Los frutos secos son a gusto: calcular unos 600 g en total.",
+  "steps": [
+    {
+      "title": "Hacer la esponja",
+      "text": "Disolver la levadura con el azúcar, la harina y la leche tibia. Tapar y dejar en un lugar tibio.",
+      "timer": 1200,
+      "ingredientRefs": [
+        "levadura",
+        "azucar-esponja",
+        "harina-esponja",
+        "leche"
+      ]
+    },
+    {
+      "title": "Preparar los secos",
+      "text": "Tamizar la harina con la sal y el azúcar rubia.",
+      "ingredientRefs": [
+        "harina-masa",
+        "sal",
+        "azucar-masa"
+      ]
+    },
+    {
+      "title": "Preparar los húmedos",
+      "text": "Mezclar los huevos, la manteca, el agua de azahar, la vainilla y el extracto de malta. Sumar la esponja.",
+      "ingredientRefs": [
+        "huevos",
+        "manteca",
+        "azahar",
+        "vainilla",
+        "malta",
+        "esponja"
+      ]
+    },
+    {
+      "title": "Amasar",
+      "text": "En batidora con gancho: primero los húmedos y después los secos, de a poco; terminar en la mesada. A mano: corona de secos con los húmedos en el centro. Si hace falta, agregar harina de a 50 g, hasta que no se pegue a los nudillos."
+    },
+    {
+      "title": "Primer leudado",
+      "text": "Formar un bollo y ponerlo en un bowl grande, tapado con film que no toque la masa. Dejar 3 horas en un lugar cálido o toda la noche en heladera (recomendado), hasta que duplique.",
+      "longStep": true
+    },
+    {
+      "title": "Rellenar",
+      "text": "Desgasificar, estirar en rectángulo y cubrir con los frutos secos.",
+      "ingredientRefs": [
+        "avellanas",
+        "pecan",
+        "almendras",
+        "caju"
+      ]
+    },
+    {
+      "title": "Armar",
+      "text": "Cerrar en tubo, cortar 6 o 7 porciones y apilarlas cruzadas, aplastando la masa."
+    },
+    {
+      "title": "Segundo leudado",
+      "text": "Poner la masa en los moldes hasta la mitad, tapar y dejar leudar 1 1/2 hora. Precalentar el horno a 180°C unos 20 minutos antes de que termine.",
+      "timer": 5400
+    },
+    {
+      "title": "Hornear",
+      "text": "Hornear a 180°C, unos 40 minutos los panes de 1/2 kg; los más chicos, menos. Están listos cuando el palillo sale limpio.",
+      "timer": 2400
+    },
+    {
+      "title": "Terminar",
+      "text": "Cubrir con almíbar o espolvorear con azúcar impalpable.",
+      "ingredientRefs": [
+        "almibar",
+        "impalpable"
+      ]
+    }
+  ]
+}

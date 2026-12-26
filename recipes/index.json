@@ -86,5 +86,13 @@
     "subtitle": "Receta de @majogm · pan chato con bolsillo de aire · cocido en sartén",
     "servings": "16 panes grandes",
     "category": "PANIFICADOS"
+  },
+  {
+    "id": "pan-dulce",
+    "icon": "pan",
+    "title": "Pan Dulce",
+    "subtitle": "Receta de @majogm · con esponja y frutos secos · leudado largo en heladera",
+    "servings": "4 panes de 1/2 kg + 1 de 250 g",
+    "category": "PANIFICADOS"
   }
 ]
